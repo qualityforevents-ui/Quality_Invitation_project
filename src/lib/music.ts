@@ -61,6 +61,14 @@ export const MUSIC_TRACKS: MusicTrack[] = [
     moodAr: 'شعبي مصري، رقص وفرفشة',
     moodEn: 'Egyptian shaabi, dance',
   },
+  {
+    id: 'ehsasy-maak',
+    file: 'ehsasy-maak.mp3',
+    nameAr: 'رامي صبري - إحساسي معاك',
+    nameEn: 'Ramy Sabry - Ehsasy Maak',
+    moodAr: 'رومانسي هادي',
+    moodEn: 'Soft and romantic',
+  },
 ];
 
 export const DEFAULT_MUSIC_TRACK_ID = 'fostanek-al-abyad';

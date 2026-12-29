@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { revalidatePath } from 'next/cache';
 import { AdminHeader, EmptyState } from '@/components/admin/AdminChrome';
 import { SubmitButton } from '@/components/admin/ActionButton';
@@ -63,6 +64,10 @@ export default async function AdminReviewsPage() {
             ? `${pending.length} رأي مستني مراجعة. مفيش حاجة بتظهر على الموقع قبل ما توافق عليها.`
             : 'مفيش آراء مستنية.'}
         </p>
+
+        <Link href="/admin/guestbook" className="text-sm font-semibold text-adm-accent underline underline-offset-4">
+          رسايل ضيوف الدعوات الخاصة
+        </Link>
 
         {all.length === 0 ? <EmptyState>لسه محدش كتب رأي.</EmptyState> : null}
 

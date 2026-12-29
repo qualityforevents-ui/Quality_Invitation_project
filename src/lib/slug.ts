@@ -175,6 +175,7 @@ const RESERVED_SLUGS = new Set([
   'build',
   'edit',
   'sample',
+  'krsta-mina',
   'about',
   'terms',
   'privacy',
