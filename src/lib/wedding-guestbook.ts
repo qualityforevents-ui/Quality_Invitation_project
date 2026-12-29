@@ -1,12 +1,12 @@
 import { db, toDateOr } from './db';
-import type { GuestbookEntry } from './guestbook-books';
+import type { GuestbookEntry } from './wedding-guestbook-books';
 
 /**
  * Messages guests leave on a bespoke invitation.
  *
  * Unlike a review, a message shows straight away: a guest who writes to a couple expects
  * to see it land, and the link only reaches people the couple sent it to. The operator
- * can hide one from /admin/guestbook, and hidden ones are kept rather than deleted.
+ * can hide one from /admin/wedding-guestbook, and hidden ones are kept rather than deleted.
  *
  * Each book is its own subcollection, so listing it newest first needs only the index
  * Firestore builds by itself. Hidden ones are dropped here instead of in the query,

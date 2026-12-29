@@ -6,7 +6,7 @@ import {
   GUESTBOOK_MAX_MESSAGE,
   GUESTBOOK_MAX_NAME,
   type GuestbookEntry,
-} from '@/lib/guestbook-books';
+} from '@/lib/wedding-guestbook-books';
 import { EASE_OUT } from '@/lib/motion';
 import { useText } from './language';
 
@@ -18,7 +18,7 @@ const FIELD =
 
 export function Guestbook({ book }: { book: string }) {
   const t = useText().t.guestbook;
-  const endpoint = `/api/guestbook/${book}`;
+  const endpoint = `/api/wedding-guestbook/${book}`;
   const [entries, setEntries] = useState<GuestbookEntry[]>([]);
   const [shown, setShown] = useState(PAGE);
   const [name, setName] = useState('');

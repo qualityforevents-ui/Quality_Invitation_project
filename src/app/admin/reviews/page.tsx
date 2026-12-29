@@ -65,7 +65,7 @@ export default async function AdminReviewsPage() {
             : 'مفيش آراء مستنية.'}
         </p>
 
-        <Link href="/admin/guestbook" className="text-sm font-semibold text-adm-accent underline underline-offset-4">
+        <Link href="/admin/wedding-guestbook" className="text-sm font-semibold text-adm-accent underline underline-offset-4">
           رسايل ضيوف الدعوات الخاصة
         </Link>
 

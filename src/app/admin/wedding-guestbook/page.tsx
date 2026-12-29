@@ -4,8 +4,8 @@ import { AdminHeader, EmptyState, SectionHeading } from '@/components/admin/Admi
 import { assertOperator, requireOperator } from '@/lib/admin-auth';
 import { cn } from '@/lib/cn';
 import { formatShortDateTime } from '@/lib/format';
-import { listAllMessages, setMessageHidden } from '@/lib/guestbook';
-import { GUESTBOOKS } from '@/lib/guestbook-books';
+import { listAllMessages, setMessageHidden } from '@/lib/wedding-guestbook';
+import { GUESTBOOKS } from '@/lib/wedding-guestbook-books';
 
 export const dynamic = 'force-dynamic';
 
@@ -18,7 +18,7 @@ async function setHidden(formData: FormData): Promise<void> {
   if (!Object.hasOwn(GUESTBOOKS, book) || !id) return;
 
   await setMessageHidden(book, id, formData.get('hidden') === 'true');
-  revalidatePath('/admin/guestbook');
+  revalidatePath('/admin/wedding-guestbook');
 }
 
 /** Guest messages show on the invitation straight away. This is where one is taken down. */

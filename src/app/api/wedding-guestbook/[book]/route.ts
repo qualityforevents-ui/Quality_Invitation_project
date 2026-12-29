@@ -1,7 +1,7 @@
 import { headers } from 'next/headers';
 import { NextResponse } from 'next/server';
-import { addMessage, listVisibleMessages } from '@/lib/guestbook';
-import { GUESTBOOK_MAX_MESSAGE, GUESTBOOK_MAX_NAME, GUESTBOOKS } from '@/lib/guestbook-books';
+import { addMessage, listVisibleMessages } from '@/lib/wedding-guestbook';
+import { GUESTBOOK_MAX_MESSAGE, GUESTBOOK_MAX_NAME, GUESTBOOKS } from '@/lib/wedding-guestbook-books';
 import { checkRateLimit, pruneRateLimits } from '@/lib/rate-limit';
 
 export const runtime = 'nodejs';

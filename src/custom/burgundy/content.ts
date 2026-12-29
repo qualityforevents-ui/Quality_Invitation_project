@@ -20,7 +20,7 @@ export const WEDDING = {
 
   musicTrackId: 'ehsasy-maak',
 
-  /** Key into GUESTBOOKS in src/lib/guestbook-books.ts. */
+  /** Key into GUESTBOOKS in src/lib/wedding-guestbook-books.ts. */
   guestbook: 'krsta-mina',
 };
 
