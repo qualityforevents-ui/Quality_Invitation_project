@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from 'next';
 import { BurgundyInvitation } from '@/custom/burgundy/BurgundyInvitation';
-import { WEDDING } from '@/custom/burgundy/content';
-import { formatEventDate } from '@/lib/format';
 
-const title = 'كرستا ومينا | دعوة فرح';
-const description = formatEventDate(WEDDING.date, 'AR');
+/* What WhatsApp shows under the link. */
+const title = 'Krsta & Mina';
+const description =
+  'We invite you to the wedding celebration of Krsta & Mina | Tuesday, January 12, 2027 | Church of St. George and Anba Abraam';
 
 /**
  * A bespoke invitation, outside the customer flow. A folder route wins over [slug], so
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: { absolute: title },
   description,
   robots: { index: false, follow: false },
-  openGraph: { title, description, type: 'website', locale: 'ar_EG' },
+  openGraph: { title, description, type: 'website', locale: 'en_US' },
   twitter: { card: 'summary_large_image', title, description },
 };
 
